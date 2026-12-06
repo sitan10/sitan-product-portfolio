@@ -1,0 +1,6 @@
+﻿Feature,"Feasibility ","Priority ","Reasoning/ Trade-off ",Risk,User value
+Crop symptom input,High,P1,"Collecting a photo and basic crop details is a practical starting point. However, a photo alone may not provide enough information to identify a crop problem.",Low,High
+Possible cause explanation,Medium,P1,"This addresses the core product hypothesis, but inaccurate explanations could mislead farmers. Reliable agricultural information and clear uncertainty messages are essential.",High,High
+Recommended next steps,Medium,P1,"Next-step guidance could help users understand their options, but recommendations must be appropriate and should direct users to experts when needed.",High,High
+Offline access,Medium,P2,"Offline access may help users with unreliable internet, but we need evidence of this need and must define what information can safely be stored offline.",Medium,Medium
+Multiple language support,Medium,P2,"Local-language guidance could improve accessibility, but translation quality and the target users' preferred languages need investigation.",Medium,Medium

@@ -1,0 +1,5 @@
+﻿Metric,Current Result,How to measure,Status,What it measures
+Understanding,Not measured yet,Ask users to explain the report in their own words.,Not tested,Whether users understand the possible causes explained in the report.
+Next-step clarity,Not measured yet,Ask users to identify an appropriate next step after reading the report,Not tested,Whether users understand what to do next.
+"Confidence ",Not measured yet,Ask users to rate their confidence before and after using the guidance,Not tested,How confident users feel about deciding their next action.
+"Safety ",Not measured yet,Give users an example of an uncertain result and ask what they would do.,Not tested,Whether users understand when a result is uncertain and expert advice may be needed.
