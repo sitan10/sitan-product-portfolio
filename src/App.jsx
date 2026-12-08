@@ -6,7 +6,7 @@ function App() {
   return (
     <div className="website">
       {/* Navigation */}
-      
+  
 <nav className="navbar">
   <div className="logo">SITAN PIPARE</div>
 
@@ -16,40 +16,51 @@ function App() {
   >
     <span className="nav-indicator"></span>
 
-    <a
-      href="#work"
-      className={activeNav === "work" ? "active" : ""}
-      onClick={() => setActiveNav("work")}
-    >
-      Work
-    </a>
+    
+<a
+  href="#work"
+  className={activeNav === "work" ? "active" : ""}
+  onClick={() => setActiveNav("work")}
+>
+  Work
+</a>
 
-    <a
-      href="#about"
-      className={activeNav === "about" ? "active" : ""}
-      onClick={() => setActiveNav("about")}
-    >
-      About
-    </a>
+<a
+  href="#about"
+  className={activeNav === "about" ? "active" : ""}
+  onClick={() => setActiveNav("about")}
+>
+  About
+</a>
 
-    <a
-      href="#contact"
-      className={activeNav === "contact" ? "active" : ""}
-      onClick={() => setActiveNav("contact")}
-    >
-      Contact
-    </a>
+<a
+  href="#research"
+  className={activeNav === "research" ? "active" : ""}
+  onClick={() => setActiveNav("research")}
+>
+  Research
+</a>
+
+<a
+  href="#contact"
+  className={activeNav === "contact" ? "active" : ""}
+  onClick={() => setActiveNav("contact")}
+>
+  Contact
+</a>
+
   </div>
 
   <a
-  href="/resume/Sitan_Pipare_Resume.pdf"
-  className="resume-btn"
-  target="_blank"
-  rel="noreferrer"
->
+    href="/resume/Sitan_Pipare_Resume.pdf"
+    className="resume-btn"
+    target="_blank"
+    rel="noreferrer"
+  >
     Resume ↗
   </a>
 </nav>
+
 
 
       {/* Hero Section */}
@@ -58,15 +69,18 @@ function App() {
           <div className="hero-content">
             <p className="eyebrow">PRODUCT • PROBLEM SOLVING • RESEARCH</p>
 
-            <h1>
-              I turn ambiguous problems
-              <span> into simple product solutions.</span>
-            </h1>
+           <h1>
+  Good products start with
+  <br />
+  <span>understanding people.</span>
+</h1>
 
-            <p className="hero-description">
-              I'm Sitan, a Computer Science graduate exploring product
-              management through research, product teardowns, and case studies.
-            </p>
+           <p className="hero-description">
+  I'm Sitan, a Computer Science graduate interested in building
+  better products and solving everyday user problems. I'm working
+  towards a career in Product Management, learning how to understand
+  users, identify problems, and turn ideas into useful solutions.
+</p>
 
             <div className="hero-buttons">
               <a href="#work" className="primary-btn">
@@ -192,8 +206,7 @@ function App() {
     className="about-photo"
   />
   <div className="photo-caption">
-    PRODUCT MANAGEMENT ENTHUSIAST
-  </div>
+ASPIRING PRODUCT MANAGER  </div>
 </div>
 
     <div className="about-main">
@@ -292,6 +305,63 @@ function App() {
 </section>
 
 
+{/* Research & Publications Section */}
+<section id="research" className="research-section">
+  <div className="research-header">
+    <p className="section-label">RESEARCH & PUBLICATIONS</p>
+    <h2>
+      Research that goes beyond the <span>screen.</span>
+    </h2>
+    <p className="research-description">
+      Exploring technology and practical problem-solving
+      through academic research.
+    </p>
+  </div>
+
+  <div className="research-card">
+    <div className="research-card-top">
+      <span className="research-tag">PUBLISHED RESEARCH</span>
+      <span className="research-year">2026</span>
+    </div>
+
+    <h3>
+      Proposed Framework for Crop Stress Detection
+      (Wheat, Maize, Rice)
+    </h3>
+
+    <p className="research-summary">
+      Research exploring a framework for crop stress detection
+      using image processing and agricultural data.
+    </p>
+
+    <div className="research-meta">
+      <div>
+        <span>CONFERENCE</span>
+        <p>MICRO 2026</p>
+      </div>
+
+      <div>
+        <span>ROLE</span>
+        <p>Co-author</p>
+      </div>
+
+      <div>
+        <span>PUBLICATION DATE</span>
+        <p>1 August 2026</p>
+      </div>
+    </div>
+
+    <a
+      href="http://actsoft.org/science/micro2026-pro/356-micro2026.pdf"
+      target="_blank"
+      rel="noreferrer"
+      className="research-link"
+    >
+      Read Published Paper <span>↗</span>
+    </a>
+  </div>
+</section>
+
         
 {/* Contact Section */}
 
@@ -304,9 +374,7 @@ function App() {
   </h2>
 
   <p className="contact-description">
-    I'm currently exploring entry-level Product Management
-    opportunities and would love to connect with people
-    building thoughtful products and solving meaningful problems.
+    I'm currently looking for entry-level Product Management opportunities. I'd love to connect with people in the product space, learn from their experiences, and explore opportunities to contribute.
   </p>
 
   <a
