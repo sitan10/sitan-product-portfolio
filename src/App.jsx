@@ -41,7 +41,12 @@ function App() {
     </a>
   </div>
 
-  <a href="#" className="resume-btn">
+  <a
+  href="/resume/Sitan_Pipare_Resume.pdf"
+  className="resume-btn"
+  target="_blank"
+  rel="noreferrer"
+>
     Resume ↗
   </a>
 </nav>
