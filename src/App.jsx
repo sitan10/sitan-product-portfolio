@@ -180,9 +180,39 @@ function App() {
     >
       View case study →
     </a>
+    
   </div>
 </article>
+<article className="project-card">
+  <img
+    src="/project-images/ecommerce-analytics-cover.png"
+    alt="E-Commerce Sales Analytics Dashboard"
+    className="project-cover"
+  />
 
+  <div className="project-number">04</div>
+
+  <div className="project-content">
+    <p className="project-type">DATA ANALYTICS PROJECT</p>
+
+    <h3>E-Commerce Sales Analytics</h3>
+
+    <p>
+      Analysing e-commerce sales data using MySQL and Power BI
+      to understand revenue trends, customer behaviour,
+      and business performance.
+    </p>
+
+    <a
+      href="https://github.com/sitan10/Ecommerce-Sales-Analytics"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="project-link"
+    >
+      View project →
+    </a>
+  </div>
+</article>
           </div>
         </section>
 
