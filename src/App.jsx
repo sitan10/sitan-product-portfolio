@@ -67,19 +67,16 @@ function App() {
       <main>
         <section className="hero-section">
           <div className="hero-content">
-            <p className="eyebrow">PRODUCT • PROBLEM SOLVING • RESEARCH</p>
+            <p className="eyebrow">PRODUCT • DATA • PROBLEM SOLVING</p>
 
            <h1>
-  Good products start with
+  Better decisions start with
   <br />
-  <span>understanding people.</span>
+  <span>understanding people and data.</span>
 </h1>
 
            <p className="hero-description">
-  I'm Sitan, a Computer Science graduate interested in building
-  better products and solving everyday user problems. I'm working
-  towards a career in Product Management, learning how to understand
-  users, identify problems, and turn ideas into useful solutions.
+  I'm Sitan, a Computer Science graduate interested in understanding user needs, analysing data, and solving business problems. I enjoy combining product thinking with data-driven analysis to identify opportunities and support better decisions.
 </p>
 
             <div className="hero-buttons">
@@ -236,34 +233,28 @@ function App() {
     className="about-photo"
   />
   <div className="photo-caption">
-ASPIRING PRODUCT MANAGER  </div>
+Aspiring Business & Product Analyst  </div>
 </div>
 
     <div className="about-main">
       <p className="about-intro">
-        Hello, I'm Sitan — a Computer Science graduate exploring
-        the world of Product Management.
+       Hello, I'm Sitan — a Computer Science graduate interested in understanding problems, exploring data, 
+       and finding meaningful solutions.
       </p>
 
       <p>
-        I enjoy understanding how people interact with products,
-        identifying where their experiences become difficult, and
-        exploring how thoughtful product decisions can solve those
-        problems.
+        I enjoy looking at challenges from both user and business perspectives. 
+        Through my projects, I've explored product research, user behaviour, 
+        SQL-based data analysis,and dashboard creation using Excel and Power BI.
       </p>
 
       <p>
-        Through CropSense, my Meesho product teardown, and my
-        Mobile Purchase Audit, I've been developing my skills in
-        product discovery, user research, prioritisation, and
-        data-driven problem solving.
+        I'm someone who enjoys learning by doing, asking questions, and turning 
+        information into actionable insights. I'm looking forward to starting my 
+        career in a role where I can combine analytical thinking, problem-solving, 
+        and product understanding to create meaningful impact.
       </p>
 
-      <p>
-        I'm currently looking for opportunities where I can learn
-        from experienced teams, contribute fresh perspectives,
-        and grow as a product professional.
-      </p>
     </div>
 
     
@@ -305,10 +296,9 @@ ASPIRING PRODUCT MANAGER  </div>
         <h3>Areas of Interest</h3>
       </div>
       <div className="flip-card-back">
-        <h3>Product Management</h3>
+        
         <p>
-          Product Discovery · User Research ·
-          Experimentation
+          Product Management · Business Analysis · Data Analytics.
         </p>
       </div>
     </div>
@@ -323,8 +313,8 @@ ASPIRING PRODUCT MANAGER  </div>
       <div className="flip-card-back">
         <h3>Learning by Building</h3>
         <p>
-          Product case studies, teardowns,
-          funnel analysis and experimentation.
+          Product case studies, SQL analysis,
+           Excel dashboards, and Power BI reports
         </p>
       </div>
     </div>
@@ -404,8 +394,7 @@ ASPIRING PRODUCT MANAGER  </div>
   </h2>
 
   <p className="contact-description">
-    I'm currently looking for entry-level Product Management opportunities. I'd love to connect with people in the product space, learn from their experiences, and explore opportunities to contribute.
-  </p>
+I'm currently looking for entry-level opportunities in Product Management and Business Analysis. I'd love to connect with teams where I can apply my problem-solving and analytical skills, learn from experienced professionals, and contribute to meaningful projects.  </p>
 
   <a
     href="mailto:sitanpipare@gmail.com"
